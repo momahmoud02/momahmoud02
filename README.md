@@ -73,6 +73,34 @@ A focused collection of my recent Power BI work, covering sales, financial perfo
       <p><a href="https://github.com/momahmoud02/samsung-supply-chain-analytics"><strong>Explore Samsung →</strong></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Saudi Aramco Operations &amp; Sustainability</h3>
+      <a href="https://github.com/momahmoud02/saudi-aramco-operations-sustainability"><img src="assets/aramco-operations-sustainability.png" width="100%" alt="Operations overview with production against target, HSE, emissions and financial cards" /></a>
+      <p>Six pages on production against target, maintenance, HSE, emissions, and financial performance across 12 simulated assets.</p>
+      <p><sub>SIMULATED DATA · Illustrative oil and gas operations; not company-reported figures.</sub></p>
+      <p><code>Power BI</code> <code>DAX</code> <code>Power Query</code></p>
+      <p><a href="https://github.com/momahmoud02/saudi-aramco-operations-sustainability"><strong>Explore Saudi Aramco →</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Emirates Aviation Intelligence</h3>
+      <a href="https://github.com/momahmoud02/emirates-aviation-intelligence"><img src="assets/emirates-aviation-intelligence.png" width="100%" alt="Aviation overview with KPI cards, a route map from Dubai, flight trend and seat utilisation" /></a>
+      <p>Four pages on 30,000 flights, on-time performance, fleet maintenance, passenger satisfaction, and a route map from Dubai.</p>
+      <p><sub>SYNTHETIC DATA · Illustrative aviation workbook; not airline-reported figures.</sub></p>
+      <p><code>Power BI</code> <code>DAX</code> <code>Route map</code></p>
+      <p><a href="https://github.com/momahmoud02/emirates-aviation-intelligence"><strong>Explore Emirates →</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Orange Egypt Customer &amp; Network Analytics</h3>
+      <a href="https://github.com/momahmoud02/orange-egypt-customer-network-analytics"><img src="assets/orange-egypt-customer-network-analytics.png" width="100%" alt="Executive overview with active customers, monthly revenue, recharge value and churn by region" /></a>
+      <p>Five pages on customers, revenue, churn, network quality, recharges, and complaints, with three synchronized filters.</p>
+      <p><sub>SYNTHETIC DATA · Illustrative telecom operations; not company-reported figures.</sub></p>
+      <p><code>Power BI</code> <code>DAX</code> <code>Churn analysis</code></p>
+      <p><a href="https://github.com/momahmoud02/orange-egypt-customer-network-analytics"><strong>Explore Orange Egypt →</strong></a></p>
+    </td>
+  </tr>
 </table>
 
 <sub>Independent portfolio projects, not commissioned by or affiliated with the featured brands. Data sources, estimates, allocations, and sample boundaries matter as much as the visuals.</sub>
