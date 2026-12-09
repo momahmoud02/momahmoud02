@@ -1,22 +1,45 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Mohamed Mahmoud — Data Analyst. Power BI, SQL, Excel, Power Query and DAX." width="100%" />
+  <img src="assets/profile-banner.svg" alt="Mohamed Mahmoud, Data Analyst. Power BI, SQL, Python, Excel, Power Query and DAX." width="100%" />
+</p>
+
+<h3 align="center">Data Analyst · Cairo, Egypt</h3>
+
+<p align="center">
+  I turn business questions into clear, interactive reports: a clean data model underneath, readable visuals on top, and every assumption stated.
 </p>
 
 <p align="center">
-  <strong>Data Analyst · Cairo, Egypt</strong><br />
-  I build interactive reports that connect business questions, data models, and clear visual analysis.
-</p>
-
-<p align="center">
-  <a href="#selected-projects">Selected projects</a> &nbsp;·&nbsp;
+  <a href="#selected-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#skills">Skills</a> &nbsp;·&nbsp;
   <a href="#how-i-work">How I work</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/mohammed-mahmoud-a2a1973b4">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://github.com/momahmoud02?tab=repositories">All repositories</a>
 </p>
 
+---
+
+## Skills
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b>Data analysis</b><br /><br />
+      <code>SQL</code> <code>Python</code> <code>Excel</code> <code>PivotTables</code>
+    </td>
+    <td width="33%" valign="top">
+      <b>Modelling</b><br /><br />
+      <code>Power Query</code> <code>DAX</code> <code>Star schema</code> <code>Data validation</code>
+    </td>
+    <td width="33%" valign="top">
+      <b>Reporting</b><br /><br />
+      <code>Power BI</code> <code>Interactive dashboards</code> <code>KPI design</code> <code>Data storytelling</code>
+    </td>
+  </tr>
+</table>
+
 ## Selected projects
 
-Fourteen interactive reports on finance, retail, supply chain, aviation and operations data. Each card opens the live dashboard in the browser; the repository holds the report files, the data model and the notes on what each dataset covers.
+Fifteen interactive reports on finance, retail, supply chain, aviation and operations data. Each card opens the live dashboard in the browser. The repository behind it holds the report files, the data model and notes on what the data covers.
 
 <table>
   <tr>
@@ -29,6 +52,16 @@ Fourteen interactive reports on finance, retail, supply chain, aviation and oper
       <p><a href="https://momahmoud02.github.io/juhayna/"><strong>Open the dashboard →</strong></a></p>
     </td>
     <td width="50%" valign="top">
+      <h3>MTG Holding Business Intelligence</h3>
+      <a href="https://momahmoud02.github.io/MTG/"><img src="assets/mtg-holding-overview.png" width="100%" alt="Executive overview with revenue, gross profit, EBITDA and net profit cards, a revenue trend and a gross profit bridge" /></a>
+      <p>Revenue, business units, revenue mix, operations and people, and budget and projects across five pages, FY2024 to FY2025.</p>
+      <p><sub>SAMPLE DATA · A case study on a sample dataset; not reported company figures.</sub></p>
+      <p><code>Power BI</code> <code>DAX</code> <code>Star schema</code></p>
+      <p><a href="https://momahmoud02.github.io/MTG/"><strong>Open the dashboard →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/momahmoud02/MTG">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>Starbucks Global Analytics</h3>
       <a href="https://momahmoud02.github.io/starbucks/"><img src="assets/starbucks-overview.png" width="100%" alt="Starbucks executive overview with financial indicators, product analysis and a revenue globe" /></a>
       <p>Reported consolidated financials beside a sixty-store operations sample, across seven pages.</p>
@@ -36,8 +69,6 @@ Fourteen interactive reports on finance, retail, supply chain, aviation and oper
       <p><code>Power BI</code> <code>DAX</code> <code>Custom visual</code></p>
       <p><a href="https://momahmoud02.github.io/starbucks/"><strong>Open the dashboard →</strong></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Saudi Aramco Operations &amp; Sustainability</h3>
       <a href="https://momahmoud02.github.io/aramco/"><img src="assets/aramco-operations-sustainability.png" width="100%" alt="Operations overview with production against target, HSE, emissions and financial cards" /></a>
@@ -46,6 +77,8 @@ Fourteen interactive reports on finance, retail, supply chain, aviation and oper
       <p><code>Power BI</code> <code>DAX</code> <code>Power Query</code></p>
       <p><a href="https://momahmoud02.github.io/aramco/"><strong>Open the dashboard →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/momahmoud02/saudi-aramco-operations-sustainability">Repository</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Emirates Aviation Intelligence</h3>
       <a href="https://momahmoud02.github.io/emirates/"><img src="assets/emirates-aviation-intelligence.png" width="100%" alt="Aviation overview with KPI cards, a route map from Dubai, flight trend and seat utilisation" /></a>
@@ -54,8 +87,6 @@ Fourteen interactive reports on finance, retail, supply chain, aviation and oper
       <p><code>Power BI</code> <code>DAX</code> <code>Route map</code></p>
       <p><a href="https://momahmoud02.github.io/emirates/"><strong>Open the dashboard →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/momahmoud02/emirates-aviation-intelligence">Repository</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Apple Revenue Atlas</h3>
       <a href="https://momahmoud02.github.io/apple/"><img src="assets/apple-revenue-atlas.png" width="100%" alt="Apple executive dashboard featuring product revenue, profitability and an interactive globe" /></a>
@@ -64,6 +95,8 @@ Fourteen interactive reports on finance, retail, supply chain, aviation and oper
       <p><code>Power BI</code> <code>DAX</code> <code>TypeScript</code></p>
       <p><a href="https://momahmoud02.github.io/apple/"><strong>Open the dashboard →</strong></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Amazon Financial Atlas</h3>
       <a href="https://momahmoud02.github.io/amazon/"><img src="assets/amazon-financial-atlas.png" width="100%" alt="Amazon financial overview with revenue, profitability and segment analysis" /></a>
@@ -72,8 +105,6 @@ Fourteen interactive reports on finance, retail, supply chain, aviation and oper
       <p><code>Power BI</code> <code>DAX</code> <code>Excel</code></p>
       <p><a href="https://momahmoud02.github.io/amazon/"><strong>Open the dashboard →</strong></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Orange Egypt Customer &amp; Network Analytics</h3>
       <a href="https://momahmoud02.github.io/orange/"><img src="assets/orange-egypt-customer-network-analytics.png" width="100%" alt="Executive overview with active customers, monthly revenue, recharge value and churn by region" /></a>
@@ -82,6 +113,8 @@ Fourteen interactive reports on finance, retail, supply chain, aviation and oper
       <p><code>Power BI</code> <code>DAX</code> <code>Churn analysis</code></p>
       <p><a href="https://momahmoud02.github.io/orange/"><strong>Open the dashboard →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/momahmoud02/orange-egypt-customer-network-analytics">Repository</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Samsung Supply Chain Analytics</h3>
       <a href="https://momahmoud02.github.io/samsung/"><img src="assets/samsung-customer-analytics.png" width="100%" alt="Sample customer analytics dashboard showing revenue, profit, discounts and order quality" /></a>
@@ -90,8 +123,6 @@ Fourteen interactive reports on finance, retail, supply chain, aviation and oper
       <p><code>Power BI</code> <code>Star schema</code> <code>DAX</code></p>
       <p><a href="https://momahmoud02.github.io/samsung/"><strong>Open the dashboard →</strong></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Microsoft Financial Analysis</h3>
       <a href="https://momahmoud02.github.io/microsoft/"><img src="assets/microsoft-financial-analysis.png" width="100%" alt="Microsoft financial dashboard displaying revenue, profitability, segment mix and a financial matrix" /></a>
@@ -100,6 +131,8 @@ Fourteen interactive reports on finance, retail, supply chain, aviation and oper
       <p><code>Power BI</code> <code>Excel</code> <code>DAX</code></p>
       <p><a href="https://momahmoud02.github.io/microsoft/"><strong>Open the dashboard →</strong></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>McDonald's Store Economics</h3>
       <a href="https://momahmoud02.github.io/mcdonalds/"><img src="assets/mcdonalds-margins-cash.png" width="100%" alt="McDonald's margins and cash dashboard with operating margins, cost structure and cash generation" /></a>
@@ -108,8 +141,6 @@ Fourteen interactive reports on finance, retail, supply chain, aviation and oper
       <p><code>Power BI</code> <code>DAX</code> <code>Financial statements</code></p>
       <p><a href="https://momahmoud02.github.io/mcdonalds/"><strong>Open the dashboard →</strong></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Tesla Sales Analysis</h3>
       <a href="https://momahmoud02.github.io/tesla/"><img src="assets/tesla-sales-analysis.png" width="100%" alt="Tesla global sales dashboard with regional trends and a sales model summary" /></a>
@@ -118,6 +149,8 @@ Fourteen interactive reports on finance, retail, supply chain, aviation and oper
       <p><code>Excel</code> <code>PivotTables</code> <code>Dashboard</code></p>
       <p><a href="https://momahmoud02.github.io/tesla/"><strong>Open the dashboard →</strong></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Supway HR Analytics</h3>
       <a href="https://momahmoud02.github.io/supway/"><img src="assets/supway-hr-analytics.png" width="100%" alt="HR analytics dashboard with attrition, headcount and salary band views" /></a>
@@ -126,8 +159,6 @@ Fourteen interactive reports on finance, retail, supply chain, aviation and oper
       <p><code>Power BI</code> <code>DAX</code> <code>People analytics</code></p>
       <p><a href="https://momahmoud02.github.io/supway/"><strong>Open the dashboard →</strong></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Ferns &amp; Petals Operations</h3>
       <a href="https://momahmoud02.github.io/ferns-and-petals/"><img src="assets/ferns-and-petals-operations.png" width="100%" alt="Retail operations dashboard with orders, products and delivery performance" /></a>
@@ -136,6 +167,8 @@ Fourteen interactive reports on finance, retail, supply chain, aviation and oper
       <p><code>Excel</code> <code>PivotTables</code> <code>Dashboard</code></p>
       <p><a href="https://momahmoud02.github.io/ferns-and-petals/"><strong>Open the dashboard →</strong></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>MT Finance Investment Survey</h3>
       <a href="https://momahmoud02.github.io/mt-finance/"><img src="assets/mt-finance-investment-dashboard.png" width="100%" alt="Investment survey dashboard with preference, objective and channel views" /></a>
@@ -144,6 +177,7 @@ Fourteen interactive reports on finance, retail, supply chain, aviation and oper
       <p><code>Power BI</code> <code>DAX</code> <code>Survey analysis</code></p>
       <p><a href="https://momahmoud02.github.io/mt-finance/"><strong>Open the dashboard →</strong></a></p>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
@@ -153,17 +187,17 @@ Fourteen interactive reports on finance, retail, supply chain, aviation and oper
 
 | Stage | What I focus on |
 | :--- | :--- |
-| Frame the question | Define the business question, reporting scope, and useful KPIs. |
-| Prepare and model | Clean data, build relationships, and keep the model understandable. |
-| Calculate and validate | Write DAX, reconcile totals, and check filter behavior and comparison periods. |
-| Design and explain | Build readable dashboards and make assumptions and limitations visible. |
-
-**Tools:** Power BI · Power Query · DAX · Excel · SQL
+| Frame the question | Define the business question, the reporting scope and the KPIs that matter. |
+| Prepare and model | Clean the data, build relationships and keep the model easy to follow. |
+| Calculate and validate | Write DAX, reconcile totals and check filters and comparison periods. |
+| Design and explain | Build readable dashboards and make assumptions and limits visible. |
 
 **Background:** Commerce and accounting, with a focus on business intelligence and practical data analysis.
 
+---
+
 ## Let's connect
 
-For dashboard projects, analytics collaboration, or Data Analyst opportunities, connect with me on [LinkedIn](https://www.linkedin.com/in/mohammed-mahmoud-a2a1973b4).
+For dashboard projects, analytics collaboration or Data Analyst roles, reach me on [LinkedIn](https://www.linkedin.com/in/mohammed-mahmoud-a2a1973b4).
 
 [Browse the full project collection →](https://github.com/momahmoud02?tab=repositories)
