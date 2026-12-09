@@ -1,41 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="336" viewBox="0 0 1280 336" role="img" aria-labelledby="title desc">
-  <title id="title">Mohamed Mahmoud — Data Analyst</title>
-  <desc id="desc">Analytics portfolio. Power BI, SQL, Excel, Power Query and DAX.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Mohamed Mahmoud, Data Analyst</title>
+  <desc id="desc">Analytics portfolio. Power BI, SQL, Python, Excel, Power Query and DAX.</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102739"/><stop offset="1" stop-color="#163F4C"/></linearGradient>
-    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#B9F4E0" stop-opacity=".14"/><stop offset="1" stop-color="#B9F4E0" stop-opacity=".025"/></linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#B9F4E0" stroke-opacity=".055"/></pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1B3A"/><stop offset="1" stop-color="#1B2F6B"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#7C9CFF"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#9DB4FF" stroke-opacity=".06"/></pattern>
   </defs>
-  <rect width="1280" height="336" rx="20" fill="url(#bg)"/>
-  <rect width="1280" height="336" rx="20" fill="url(#grid)"/>
-  <rect x="0" y="50" width="5" height="236" rx="2" fill="#85D9BD"/>
-  <g font-family="Segoe UI,Arial,sans-serif">
-    <text x="54" y="49" fill="#98C8CA" font-size="16" letter-spacing="4">ANALYTICS PORTFOLIO</text>
-    <text x="51" y="118" fill="#F1F8FA" font-size="62" font-weight="700" letter-spacing="-1">MOHAMED</text>
-    <text x="51" y="184" fill="#F1F8FA" font-size="62" font-weight="700" letter-spacing="-1">MAHMOUD</text>
-    <text x="54" y="241" fill="#9AE6CD" font-size="27" font-weight="600">Data Analyst</text>
-    <text x="54" y="286" fill="#B5CAD4" font-size="21">Power BI · SQL · Excel · Power Query · DAX</text>
+  <rect width="1280" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#grid)"/>
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+    <text x="64" y="64" fill="#8FA8E8" font-size="15" letter-spacing="5">ANALYTICS PORTFOLIO</text>
+    <text x="62" y="140" fill="#FFFFFF" font-size="64" font-weight="700" letter-spacing="-1">Mohamed Mahmoud</text>
+    <text x="64" y="192" fill="#7C9CFF" font-size="28" font-weight="600">Data Analyst</text>
+    <g font-size="17" fill="#DCE6FF">
+      <rect x="64" y="226" width="102" height="36" rx="18" fill="#FFFFFF" fill-opacity=".09" stroke="#9DB4FF" stroke-opacity=".35"/><text x="115" y="249" text-anchor="middle">Power BI</text>
+      <rect x="176" y="226" width="68" height="36" rx="18" fill="#FFFFFF" fill-opacity=".09" stroke="#9DB4FF" stroke-opacity=".35"/><text x="210" y="249" text-anchor="middle">SQL</text>
+      <rect x="254" y="226" width="92" height="36" rx="18" fill="#FFFFFF" fill-opacity=".09" stroke="#9DB4FF" stroke-opacity=".35"/><text x="300" y="249" text-anchor="middle">Python</text>
+      <rect x="356" y="226" width="86" height="36" rx="18" fill="#FFFFFF" fill-opacity=".09" stroke="#9DB4FF" stroke-opacity=".35"/><text x="399" y="249" text-anchor="middle">Excel</text>
+      <rect x="452" y="226" width="130" height="36" rx="18" fill="#FFFFFF" fill-opacity=".09" stroke="#9DB4FF" stroke-opacity=".35"/><text x="517" y="249" text-anchor="middle">Power Query</text>
+      <rect x="592" y="226" width="72" height="36" rx="18" fill="#FFFFFF" fill-opacity=".09" stroke="#9DB4FF" stroke-opacity=".35"/><text x="628" y="249" text-anchor="middle">DAX</text>
+    </g>
   </g>
-  <g stroke="#8ACBBD" stroke-opacity=".4" fill="none" stroke-width="2">
-    <path d="M851 139H891V93H930M851 139H891V249H930M1084 93H1120V168H1160M1084 249H1120V168"/>
-  </g>
-  <g fill="url(#panel)" stroke="#ABD8D0" stroke-opacity=".24">
-    <rect x="707" y="79" width="144" height="120" rx="14"/>
-    <rect x="930" y="49" width="154" height="89" rx="14"/>
-    <rect x="930" y="204" width="154" height="89" rx="14"/>
-    <rect x="1160" y="127" width="70" height="83" rx="14"/>
-  </g>
-  <g fill="#91DECA">
-    <rect x="727" y="101" width="52" height="7" rx="3" opacity=".85"/>
-    <rect x="727" y="128" width="104" height="6" rx="3" opacity=".2"/>
-    <rect x="727" y="149" width="84" height="6" rx="3" opacity=".2"/>
-    <rect x="727" y="170" width="96" height="6" rx="3" opacity=".2"/>
-    <rect x="950" y="70" width="62" height="7" rx="3" opacity=".85"/>
-    <rect x="950" y="96" width="113" height="5" rx="2" opacity=".2"/>
-    <rect x="950" y="113" width="83" height="5" rx="2" opacity=".2"/>
-    <rect x="950" y="225" width="70" height="7" rx="3" opacity=".85"/>
-    <rect x="950" y="251" width="113" height="5" rx="2" opacity=".2"/>
-    <rect x="950" y="268" width="96" height="5" rx="2" opacity=".2"/>
-    <circle cx="1195" cy="168" r="12" opacity=".8"/>
+  <g>
+    <rect x="800" y="52" width="400" height="216" rx="18" fill="#FFFFFF" fill-opacity=".06" stroke="#9DB4FF" stroke-opacity=".3"/>
+    <rect x="828" y="76" width="70" height="8" rx="4" fill="#9DB4FF" opacity=".8"/>
+    <rect x="828" y="96" width="110" height="5" rx="2.5" fill="#9DB4FF" opacity=".25"/>
+    <g fill="url(#bar)">
+      <rect x="832" y="196" width="34" height="48" rx="5"/><rect x="882" y="170" width="34" height="74" rx="5"/>
+      <rect x="932" y="148" width="34" height="96" rx="5"/><rect x="982" y="176" width="34" height="68" rx="5"/>
+      <rect x="1032" y="124" width="34" height="120" rx="5"/><rect x="1082" y="108" width="34" height="136" rx="5"/>
+    </g>
+    <path d="M840 190 L899 160 L949 138 L999 164 L1049 112 L1099 96 L1160 76" fill="none" stroke="#E6EEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+    <circle cx="1160" cy="76" r="6" fill="#FFFFFF"/>
+    <rect x="1136" y="150" width="38" height="8" rx="4" fill="#9DB4FF" opacity=".3"/><rect x="1136" y="170" width="38" height="8" rx="4" fill="#9DB4FF" opacity=".2"/><rect x="1136" y="190" width="38" height="8" rx="4" fill="#9DB4FF" opacity=".2"/>
   </g>
 </svg>
