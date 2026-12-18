@@ -37,44 +37,39 @@
 
 Four reports that show how I work: a modelled dataset underneath, measures I can explain line by line, and pages built for the question being asked. Each card opens the live report in the browser.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>MTG Holding — Business Intelligence</h3>
-      <a href="https://momahmoud02.github.io/MTG/"><img src="assets/mtg-holding-overview.png" width="100%" alt="Executive overview with revenue, gross profit, EBITDA and net profit cards, a revenue trend and a gross profit bridge" /></a>
-      <p>Revenue, business units, revenue mix, operations and people, and budget and projects across five pages, FY2024 to FY2025.</p>
-      <p><sub>SAMPLE DATA · A case study on a sample dataset; not reported company figures.</sub></p>
-      <p><code>Power BI</code> <code>DAX</code> <code>Star&nbsp;schema</code></p>
-      <p><a href="https://momahmoud02.github.io/MTG/"><strong>Open the report →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/momahmoud02/MTG">Repository</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Saudi Aramco — Operations &amp; Sustainability</h3>
-      <a href="https://momahmoud02.github.io/aramco/"><img src="assets/aramco-operations-sustainability.png" width="100%" alt="Operations overview with production against target, HSE, emissions and financial cards" /></a>
-      <p>Production against plan, maintenance, HSE, emissions and modelled financials across twelve assets and six pages.</p>
-      <p><sub>SIMULATED DATA · Illustrative oil and gas operations; not company-reported figures.</sub></p>
-      <p><code>Power BI</code> <code>DAX</code> <code>Power Query</code></p>
-      <p><a href="https://momahmoud02.github.io/aramco/"><strong>Open the report →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/momahmoud02/saudi-aramco-operations-sustainability">Repository</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Emirates — Aviation Intelligence</h3>
-      <a href="https://momahmoud02.github.io/emirates/"><img src="assets/emirates-aviation-intelligence.png" width="100%" alt="Aviation overview with KPI cards, a route map from Dubai, flight trend and seat utilisation" /></a>
-      <p>Flights, on-time performance, fleet maintenance and passenger experience, with a route map and four filters.</p>
-      <p><sub>SYNTHETIC DATA · Illustrative aviation workbook; not airline-reported figures.</sub></p>
-      <p><code>Power BI</code> <code>DAX</code> <code>Route map</code></p>
-      <p><a href="https://momahmoud02.github.io/emirates/"><strong>Open the report →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/momahmoud02/emirates-aviation-intelligence">Repository</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Orange Egypt — Customer &amp; Network Analytics</h3>
-      <a href="https://momahmoud02.github.io/orange/"><img src="assets/orange-egypt-customer-network-analytics.png" width="100%" alt="Executive overview with active customers, monthly revenue, recharge value and churn by region" /></a>
-      <p>Customers, revenue, churn, network quality, recharges and complaints across five pages and three filters.</p>
-      <p><sub>SYNTHETIC DATA · Illustrative telecom operations; not company-reported figures.</sub></p>
-      <p><code>Power BI</code> <code>DAX</code> <code>Churn analysis</code></p>
-      <p><a href="https://momahmoud02.github.io/orange/"><strong>Open the report →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/momahmoud02/orange-egypt-customer-network-analytics">Repository</a></p>
-    </td>
-  </tr>
-</table>
+<h3>MTG Holding — Business Intelligence</h3>
+<a href="https://momahmoud02.github.io/MTG/"><img src="assets/mtg-holding-overview.png" width="100%" alt="Executive overview with revenue, gross profit, EBITDA and net profit cards, a revenue trend and a gross profit bridge" /></a>
+<p>Revenue, business units, revenue mix, operations and people, and budget and projects across five pages, FY2024 to FY2025.</p>
+<p><sub>SAMPLE DATA · A case study on a sample dataset; not reported company figures.</sub></p>
+<p><code>Power BI</code> <code>DAX</code> <code>Star&nbsp;schema</code></p>
+<p><a href="https://momahmoud02.github.io/MTG/"><strong>Open the report →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/momahmoud02/MTG">Repository</a></p>
+
+<hr />
+
+<h3>Saudi Aramco — Operations &amp; Sustainability</h3>
+<a href="https://momahmoud02.github.io/aramco/"><img src="assets/aramco-operations-sustainability.png" width="100%" alt="Operations overview with production against target, HSE, emissions and financial cards" /></a>
+<p>Production against plan, maintenance, HSE, emissions and modelled financials across twelve assets and six pages.</p>
+<p><sub>SIMULATED DATA · Illustrative oil and gas operations; not company-reported figures.</sub></p>
+<p><code>Power BI</code> <code>DAX</code> <code>Power Query</code></p>
+<p><a href="https://momahmoud02.github.io/aramco/"><strong>Open the report →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/momahmoud02/saudi-aramco-operations-sustainability">Repository</a></p>
+
+<hr />
+
+<h3>Emirates — Aviation Intelligence</h3>
+<a href="https://momahmoud02.github.io/emirates/"><img src="assets/emirates-aviation-intelligence.png" width="100%" alt="Aviation overview with KPI cards, a route map from Dubai, flight trend and seat utilisation" /></a>
+<p>Flights, on-time performance, fleet maintenance and passenger experience, with a route map and four filters.</p>
+<p><sub>SYNTHETIC DATA · Illustrative aviation workbook; not airline-reported figures.</sub></p>
+<p><code>Power BI</code> <code>DAX</code> <code>Route map</code></p>
+<p><a href="https://momahmoud02.github.io/emirates/"><strong>Open the report →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/momahmoud02/emirates-aviation-intelligence">Repository</a></p>
+
+<hr />
+
+<h3>Orange Egypt — Customer &amp; Network Analytics</h3>
+<a href="https://momahmoud02.github.io/orange/"><img src="assets/orange-egypt-customer-network-analytics.png" width="100%" alt="Executive overview with active customers, monthly revenue, recharge value and churn by region" /></a>
+<p>Customers, revenue, churn, network quality, recharges and complaints across five pages and three filters.</p>
+<p><sub>SYNTHETIC DATA · Illustrative telecom operations; not company-reported figures.</sub></p>
+<p><code>Power BI</code> <code>DAX</code> <code>Churn analysis</code></p>
+<p><a href="https://momahmoud02.github.io/orange/"><strong>Open the report →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/momahmoud02/orange-egypt-customer-network-analytics">Repository</a></p>
 
 ## 🗂 More projects
 
