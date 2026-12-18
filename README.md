@@ -107,7 +107,7 @@ Fifteen reports in total, on finance, retail, supply chain, aviation and operati
 | Calculate and validate | Write DAX, reconcile totals and check filters and comparison periods. |
 | Design and explain | Build readable dashboards and make assumptions and limits visible. |
 
-**Background:** Commerce and accounting, with a focus on business intelligence and practical data analysis. Currently open to Data Analyst roles in Egypt and the Gulf.
+**Background:** Commerce and accounting, with a focus on business intelligence and practical data analysis. Currently open to Data Analyst roles, remote or based in Egypt and the Gulf.
 
 ---
 
