@@ -37,6 +37,15 @@
 
 Four reports that show how I work: a modelled dataset underneath, measures I can explain line by line, and pages built for the question being asked. Each card opens the live report in the browser.
 
+<h3>Aman Pharmacies — FY2025 Sales, Inventory &amp; Supply Chain</h3>
+<a href="https://momahmoud02.github.io/aman-pharmacies-report-2025/"><img src="assets/aman-pharmacies-report-2025.png" width="100%" alt="Overview page with net sales, gross margin, units sold, days out of stock, late orders and return rate cards, a monthly sales trend, category share and the top five branches" /></a>
+<p>Sales and margin, ten branches, products and categories, stockouts, suppliers, customers and returns across eight pages, January to December 2025.</p>
+<p><sub>SYNTHETIC DATA · Illustrative pharmacy retail operations; not reported figures of any real chain.</sub></p>
+<p><code>Power BI</code> <code>DAX</code> <code>Star&nbsp;schema</code></p>
+<p><a href="https://momahmoud02.github.io/aman-pharmacies-report-2025/"><strong>Open the report →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/momahmoud02/aman-pharmacies-report-2025">Repository</a></p>
+
+<hr />
+
 <h3>MTG Holding — Business Intelligence</h3>
 <a href="https://momahmoud02.github.io/MTG/"><img src="assets/mtg-holding-overview.png" width="100%" alt="Executive overview with revenue, gross profit, EBITDA and net profit cards, a revenue trend and a gross profit bridge" /></a>
 <p>Revenue, business units, revenue mix, operations and people, and budget and projects across five pages, FY2024 to FY2025.</p>
@@ -73,7 +82,7 @@ Four reports that show how I work: a modelled dataset underneath, measures I can
 
 ## 🗂 More projects
 
-Fifteen reports in total, on finance, retail, supply chain, aviation and operations data. The rest:
+Sixteen reports in total, on finance, retail, supply chain, aviation and operations data. The rest:
 
 <p>
   <a href="https://momahmoud02.github.io/juhayna/">Juhayna</a> ·
@@ -89,7 +98,7 @@ Fifteen reports in total, on finance, retail, supply chain, aviation and operati
   <a href="https://momahmoud02.github.io/mt-finance/">MT Finance</a>
 </p>
 
-<p><a href="https://momahmoud02.github.io/portfolio/"><strong>See all fifteen, with previews →</strong></a></p>
+<p><a href="https://momahmoud02.github.io/portfolio/"><strong>See all sixteen, with previews →</strong></a></p>
 
 <sub>Independent portfolio projects, not commissioned by or affiliated with the featured brands. Every report states its data source and limits on the page itself: simulated, synthetic, sampled or reported figures.</sub>
 
