@@ -35,7 +35,7 @@
 
 ## 📊 Featured work
 
-Four reports that show how I work: a modelled dataset underneath, measures I can explain line by line, and pages built for the question being asked. Each card opens the live report in the browser.
+Five reports that show how I work: a modelled dataset underneath, measures I can explain line by line, and pages built for the question being asked. Each card opens the live report in the browser.
 
 <h3>Aman Pharmacies — FY2025 Sales, Inventory &amp; Supply Chain</h3>
 <a href="https://momahmoud02.github.io/aman-pharmacies-report-2025/"><img src="assets/aman-pharmacies-report-2025.png" width="100%" alt="Overview page with net sales, gross margin, units sold, days out of stock, late orders and return rate cards, a monthly sales trend, category share and the top five branches" /></a>
